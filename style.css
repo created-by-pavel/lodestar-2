@@ -1525,6 +1525,7 @@ main {
         border-bottom: 1px solid #e7ebf2;
         box-shadow: var(--shadow-header);
         backdrop-filter: blur(12px);
+        z-index: 101;
     }
 
     .brand {
