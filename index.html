@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lodestar — таможенное оформление и сопровождение ВЭД для бизнеса</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к содержанию</a>
+  <div class="page" id="top">
+    <header class="header">
+      <a class="brand" href="#">
+        <img src="images/logo.png" alt="Lodestar">
+        <div class="brand-desc">
+          <span>Lodestar</span><br>логистическая компания
+        </div>
+      </a>
+
+      <div class="contacts">
+        <div class="contact">
+          <div>
+            <strong>8 (800) 707 52 79</strong>
+            <small>офис в Москве</small>
+          </div>
+        </div>
+
+        <div class="contact">
+          <div class="contact-icon"></div>
+          <div>
+            <strong>8 (423) 249 56 53</strong>
+            <small>офис во Владивостоке</small>
+          </div>
+        </div>
+
+        <div class="emails">
+          <div><span>✉</span><strong>info1@lodestar.ru</strong><small> - Влк</small></div>
+          <div><span>✉</span><strong>moscow1@lodestar.ru</strong><small> - Мск</small></div>
+        </div>
+      </div>
+
+      <button class="mobile-menu-button" id="mobileMenuButton" type="button" aria-label="Открыть меню" aria-controls="mobileMenu" aria-expanded="false">
+        <span class="menu-icon">
+      <i></i>
+      <i></i>
+    </span>
+      </button>
+    </header>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <div class="mobile-menu-header">
+        <a href="#" class="mobile-menu-logo">
+          <img src="images/logo.png" alt="Lodestar">
+          <div class="brand-desc">
+            <span>Lodestar</span><br>логистическая компания
+          </div>
+        </a>
+        <button class="mobile-menu-close" id="mobileMenuClose" type="button" aria-label="Закрыть меню">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+      <nav class="mobile-nav">
+        <a href="#services" class="mobile-nav-link">
+          <span>01</span>
+          <strong>О нас</strong>
+          <b><svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 21L21 3M10 3H21V14"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+            />
+          </svg></b>
+        </a>
+        <a href="#tariffs" class="mobile-nav-link">
+          <span>02</span>
+          <strong>Тарифы</strong>
+          <b><svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 21L21 3M10 3H21V14"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+            />
+          </svg></b>
+        </a>
+        <a href="#faq" class="mobile-nav-link">
+          <span>03</span>
+          <strong>FAQ</strong>
+          <b><svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 21L21 3M10 3H21V14"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+            />
+          </svg></b>
+        </a>
+        <a href="#footer" class="mobile-nav-link">
+          <span>04</span>
+          <strong>Контакты</strong>
+          <b><svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 21L21 3M10 3H21V14"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+            />
+          </svg></b>
+        </a>
+      </nav>
+      <div class="mobile-menu-contacts">
+        <a href="tel:+78007075279">
+          <small>Москва</small>
+          8 (800) 707 52 79
+        </a>
+        <a href="tel:+74232495653">
+          <small>Владивосток</small>
+          8 (423) 249 56 53
+        </a>
+        <a href="mailto:info@lodestar.ru">
+          <small>Email</small>
+          info@lodestar.ru
+        </a>
+      </div>
+    </div>
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
+
+    <main id="main-content">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="hero-line">
+          логистика, таможня и маркировка
+        </div>
+        <h1>ИМПОРТ<br><span style="color: var(--blue);"> ПОД КЛЮЧ.</span><br>ТОВАР - У ВАС</h1>
+
+        <p class="lead">
+        От оплаты поставщику до таможенного оформления <br>и документов. Вы занимаетесь продажами - мы ведем поставку</p>
+
+        <div class="service-tags">
+          <span class="market-chip">OZON <i>×</i> WILDBERRIES</span>
+          <span>Честный знак</span>
+          <span>20 лет в логистике</span>
+        </div>
+        <a class="primary-cta" href="#form">Рассчитать поставку&nbsp; →</a>
+      </div>
+      <div class="market-ribbon">Для продавцов<strong>OZON <i>×</i> WB</strong></div>
+    </section>
+
+      <section id="form">
+      <form class="lead-form bottom-zone" id="port-form">
+        <div class="intro-line">
+          <div><h2 class="form-title">Узнайте стоимость вашей поставки</h2>
+            <p class="form-sub">Три детали для расчёта. Инвойс можно приложить позже.</p></div>
+        </div>
+        <div class="fields"><label class="field"><span>Какой товар</span><input name="cargo"
+                                                                                placeholder="Название или ссылка"
+                                                                                required></label><label
+                class="field"><span>Маршрут</span><input name="route" placeholder="Страна → город"
+                                                         required></label><label class="field"><span>Email для ответа</span><input
+                name="email" placeholder="name@company.ru" required type="email"></label></div>
+        <div class="form-foot"><label class="attach"><span class="attach-copy">＋&nbsp; Прикрепить инвойс, если есть</span><input
+                aria-label="Прикрепить инвойс" type="file" accept=".pdf,.jpg,.jpeg,.png,.xlsx,.xls,.docx"></label>
+          <button class="form-submit" type="submit">Получить расчёт&nbsp; →</button>
+        </div>
+        <p class="legal">Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности.</p>
+      </form>
+      </section>
+
+    <section class="stats">
+      <div class="stat">
+        <div class="stat-number">
+          <strong class="counter" data-target="20">0</strong><strong>+</strong>
+        </div>
+        <span>лет опыта</span>
+      </div>
+
+      <div class="stat">
+        <div class="stat-number">
+          <strong class="counter" data-target="1000">0</strong><strong>+</strong>
+        </div>
+        <span>довольных клиентов</span>
+      </div>
+
+      <div class="stat">
+        <div class="stat-number">
+          <strong class="counter" data-target="1">0</strong><strong>M+</strong>
+        </div>
+        <span>sku импортировали в рф</span>
+      </div>
+
+      <div class="stat">
+        <div class="stat-number">
+          <strong>></strong>
+          <strong class="counter" data-target="100000000">0</strong><strong>$</strong>
+        </div>
+        <span>суммы международных контрактов</span>
+      </div>
+    </section>
+
+      <section class="block audiences" id="audiences">
+        <div class="audiences-top">
+          <div class="audiences-heading">
+            <p class="eyebrow">КОМУ МЫ ПОМОГАЕМ</p>
+              <h2>Внешнеэкономические задачи<br>для разных направлений бизнеса</h2>
+          </div>
+          <div class="audiences-lead">
+            <span class="audiences-lead-line"></span>
+            <p>
+              Выстраиваем эффективные решения для импорта,
+              логистики и таможенного оформления —
+              с учётом особенностей вашего бизнеса.
+            </p>
+          </div>
+        </div>
+
+
+        <div class="audiences-editorial">
+          <!-- Большой левый блок -->
+          <div class="audiences-main">
+            <span class="audience-editorial-number">01</span>
+            <div class="audiences-main-content">
+              <p class="audience-editorial-label">ОПТОВАЯ ТОРГОВЛЯ</p>
+              <h3>Оптовые компании</h3>
+              <p>
+                Организуем международные поставки коммерческих
+                партий товаров: от расчётов с поставщиком
+                до доставки и таможенного оформления.
+              </p>
+              <span class="audience-editorial-bottom">
+                    КОМПЛЕКСНОЕ СОПРОВОЖДЕНИЕ ИМПОРТА
+                </span>
+            </div>
+            <div class="audiences-main-image"></div>
+          </div>
+
+
+          <!-- Правый верхний блок -->
+
+          <article class="audience-editorial-card">
+            <span class="audience-editorial-number">02</span>
+            <div>
+              <p class="audience-editorial-label">E-COMMERCE</p>
+              <h3>Маркетплейсы</h3>
+              <p>
+                Сопровождаем импорт для Ozon и Wildberries, помогаем с маркировкой.
+              </p>
+            </div>
+            <span class="audience-editorial-arrow">↗</span>
+          </article>
+
+
+          <!-- Правый нижний блок -->
+
+          <article class="audience-editorial-card">
+            <span class="audience-editorial-number">03</span>
+            <div>
+              <p class="audience-editorial-label">ГОСУДАРСТВЕННЫЕ КОНТРАКТЫ</p>
+              <h3>Участники госзакупок</h3>
+              <p>
+                Сопровождение импортной составляющей контрактов и подготовка документов.
+              </p>
+            </div>
+            <span class="audience-editorial-arrow">↗</span>
+          </article>
+
+
+          <!-- Нижний широкий блок -->
+
+          <article class="audience-editorial-wide">
+            <div class="audience-wide-number">
+              04
+            </div>
+            <div class="audience-wide-content">
+              <p class="audience-editorial-label">SMALL & MEDIUM BUSINESS</p>
+              <h3>Малый и средний бизнес</h3>
+              <p>
+                Помогаем организовать первые международные поставки,
+                подобрать схему импорта и выстроить работу с зарубежными
+                партнёрами без собственного ВЭД-отдела.
+              </p>
+            </div>
+            <div class="audience-wide-mark"><img src="images/bag.webp"></div>
+          </article>
+        </div>
+      </section>
+
+    <section class="block info" id="services"><p class="eyebrow">ОДИН ПАРТНЁР НА ВСЁМ ПУТИ</p>
+      <h2>От зарубежного поставщика<br>до вашего товара в России</h2>
+      <p class="intro">Берём на себя отдельный этап или всю поставку целиком. Подберём схему под товар, маршрут и
+        документы.</p>
+      <div class="cards">
+        <article><b>01</b>
+          <h3>Импорт под ключ</h3>
+          <p>Расчёты с поставщиком, международная доставка, таможенное оформление и документы.</p></article>
+        <article><b>02</b>
+          <h3>Таможенное оформление</h3>
+          <p>Подбор кода ТН ВЭД, подготовка и подача декларации, сопровождение таможенных процедур.</p></article>
+        <article><b>03</b>
+          <h3>Платежи поставщику</h3>
+          <p>Помогаем организовать международные расчёты и подготовить документы по сделке.</p></article>
+        <article><b>04</b>
+          <h3>Маркировка и сертификация</h3>
+          <p>Помогаем с «Честным знаком» и разрешительными документами для ввоза товаров.</p></article>
+      </div>
+    </section>
+
+    <section class="market" id="market">
+      <div><p class="eyebrow" style="color: white; opacity: .85;">ДЛЯ ПРОДАВЦОВ OZON И WILDBERRIES</p>
+        <h2>Поставка для маркетплейса начинается с правильного импорта</h2>
+        <p>Привезём товар от зарубежного поставщика, организуем таможенное оформление и поможем с требованиями
+          маркировки.</p><a class="action" href="#port-form">Обсудить поставку →</a></div>
+      <div class="mark-card"><span>ЧЕСТНЫЙ ЗНАК</span>
+        <h3>Коды, документы и ввод товара в оборот</h3>
+        <p>Помогаем разобраться с маркировкой и подготовить документы для продажи товара в России.</p></div>
+    </section>
+
+    <section class="block" id="process"><p class="eyebrow">ПОНЯТНЫЙ МАРШРУТ</p>
+      <h2>Как проходит поставка</h2>
+      <div class="steps">
+        <article><b>01</b>
+          <h3>Разбираем задачу</h3>
+          <p>Изучаем товар, поставщика, маршрут и документы.</p></article>
+        <article><b>02</b>
+          <h3>Готовим расчёт</h3>
+          <p>Предлагаем схему поставки и коммерческое предложение.</p></article>
+        <article><b>03</b>
+          <h3>Ведём поставку</h3>
+          <p>Организуем расчёты, перевозку и таможенное оформление.</p></article>
+        <article><b>04</b>
+          <h3>Передаём товар</h3>
+          <p>Вы получаете товар и документы по поставке.</p></article>
+      </div>
+    </section>
+
+    <!-- Tariffs -->
+    <section class="tariffs" id="tariffs">
+      <div class="tariffs-inner">
+        <div class="section-heading tariffs-heading">
+          <h2>ТАРИФЫ</h2>
+          <p>Прозрачная стоимость основных таможенных услуг без скрытых платежей.</p>
+        </div>
+
+        <div class="tariff-groups">
+          <div class="tariff-group">
+            <div class="tariff-group-title">ОФОРМЛЕНИЕ БЛАНКА ТАМОЖЕННОЙ ДЕКЛАРАЦИИ <span>(УСЛОВНЫЕ ТАРИФЫ)</span></div>
+            <div class="tariff-row"><span>Оформление образцов</span><strong>от 12 000 ₽</strong></div>
+            <div class="tariff-row"><span>Подача декларации на товар (за одну ДТ)</span><strong>16 000 ₽</strong></div>
+            <div class="tariff-row"><span>Каждая последующая подача ДТ, в случае отказа в выпуске товаров по первоначально поданной ДТ</span><strong>10 000 ₽</strong></div>
+          </div>
+
+          <div class="tariff-group">
+            <div class="tariff-group-title">ОФОРМЛЕНИЕ БЛАНКА ДОБАВОЧНОГО ЛИСТА ДЕКЛАРАЦИИ</div>
+            <div class="tariff-row"><span>За каждый дополнительный лист</span><strong>1500 ₽</strong></div>
+            <div class="tariff-row"><span>За каждый дополнительный контейнер</span><strong>1500 ₽</strong></div>
+          </div>
+
+          <div class="tariff-group tariff-group-small">
+            <div class="tariff-group-title">ПРОЧИЕ УСЛУГИ</div>
+            <div class="tariff-row"><span>Ответ за дополнительную проверку</span><strong>2 000 ₽</strong></div>
+            <div class="tariff-row"><span>Представление документов в таможенный орган по запросам таможенного органа в рамках проведения дополнительной проверки</span><strong>от 8000 ₽</strong></div>
+            <div class="tariff-row"><span>Услуга по изготовлению ЭЦП для клиента</span><strong>5 000 ₽</strong></div>
+            <div class="tariff-row"><span>Таможенный Досмотр (в зависимости от сложности досмотра LCL/FCL)</span><strong>от 15 000 ₽</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block geography" id="geography">
+      <div><p class="eyebrow">ГЕОГРАФИЯ РАБОТЫ</p>
+        <h2>Ваш бизнес в любом регионе.<br>Лодстар — рядом.</h2>
+        <p class="intro">Сопровождаем компании по всей России и работаем с основными таможенными управлениями. Офисы
+          компании находятся в Москве и Владивостоке.</p><a class="action" href="#port-form">Обсудить маршрут
+          →</a></div>
+      <div class="geo-visual">
+        <div class="geo-route"><span>МОСКВА</span><i></i><span>ВЛАДИВОСТОК</span></div>
+        <strong>Работаем<br>по всей России</strong><small>Таможня · логистика · ВЭД</small></div>
+    </section>
+
+    <section class="geo">
+      <div class="geo-heading">
+      </div>
+      <div class="geo-img">
+        <img src="images/geo.png" alt="карта">
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+      <div><p class="eyebrow">ОТВЕЧАЕМ НА ВОПРОСЫ</p></div>
+      <div class="faq-title-wrap">
+        <h2>Что важно знать до начала работы</h2>
+      </div>
+
+      <div class="faq-layout">
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Какие данные вам необходимы для расчета всех затрат по моей поставке?</summary>
+            <div class="faq-answer">Минимальные сведения, которые мы должны получить для точного расчета – полное наименование товара (его техническое описание), инвойсная стоимость товара, транспортные габариты и веса грузовых мест, пункт отправления за рубежом и пункт назначения в РФ.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Делает ли Вы сертификацию ввозимой продукции?</summary>
+            <div class="faq-answer">Мы предоставляем полный спектр услуг по сертификации продукции, включая сертификаты, декларации соответствия ГОСТ Р, декларации соответствия нормам Таможенного союза и прочие разрешительные документы.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Курс юаня/доллара сильно меняется. Как фиксируется цена для меня?</summary>
+            <div class="faq-answer">Мы фиксируем итоговую рублевую стоимость в два этапа. Первый – по дате оплаты инвойса поставщика, которая происходит на следующий день после поступления денежных средств от Вас. Второй - по дате подачи таможенной декларации в таможенный орган (Импорт 40). Происходит после поступления от Вас денежных средств для оплаты ввозных таможенных платежей, налогов и наличии всех необходимых документов.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Что входит в итоговую сумму УПД?</summary>
+            <div class="faq-answer">В УПД мы включаем полную стоимость поставки под ключ. Сюда входят: организация всей логистической цепочки по доставке груза, таможенные пошлины и НДС, которые мы уплачиваем как импортер, а также наши услуги по организации ВЭД.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Кто отвечает за маркировку «Честный знак»? Мы слышали, что импортер должен вводить товары в оборот через систему. Как это организовано у вас?</summary>
+            <div class="faq-answer">Да, именно мы как импортёры являемся тем звеном, которое вводит товар в оборот на территории РФ. Поэтому мы сами регистрируем все ввозимые товары в системе «Честный знак». Мы приобретаем коды маркировки у оператора, загружаем их в наш личный кабинет, а при таможенной очистке подаём сведения о вводе в оборот. Вместе с товаром мы передаём вам отчёт о введении в оборот (электронный документ) и, при необходимости, сами коды (Data Matrix) в формате, удобном для вашей розницы. Вам остаётся только при продаже вывести коды из оборота — мы уже сделали всю основную работу.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Работаете ли вы с маркетплейсами?</summary>
+            <div class="faq-answer">Да, сопровождаем поставки для продавцов маркетплейсов и помогаем организовать импорт под регулярные поставки.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Работаете ли вы по всей России?</summary>
+            <div class="faq-answer">Да, сопровождаем бизнес из всех регионов России. Основные офисы находятся во Владивостоке и Москве.</div>
+          </details>
+        </div>
+
+        <div class="faq-visual">
+          <img src="images/faq-crane.png" alt="Погрузка контейнера">
+        </div>
+      </div>
+    </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+      <div class="footer-main">
+        <div class="footer-about">
+          <div class="footer-brand-row">
+            <img src="images/logo.png" alt="Lodestar">
+            <span>Платёжный агент для ВЭД</span>
+          </div>
+          <p class="footer-description">
+            Оплата зарубежных счетов за 1–2 дня.<br>
+            Импорт и экспорт · Валютная выручка · Агентские расчёты<br>
+            Понятные условия и полный комплект документов.
+          </p>
+          <small>ООО "Лодестар" · ИНН 2536236354 · КПП 254001001 · ОГРН 1102543012468</small>
+        </div>
+
+        <div class="footer-address">
+          <div class="address-block">
+            <strong>Адрес Владивосток:</strong>
+            <p>690065, Приморский край, г. Владивосток,<br>ул. Стрельникова, 7, офис 505</p>
+          </div>
+          <div class="address-block">
+            <strong>Адрес Москва:</strong>
+            <p>107140, Московская область, г. Москва,<br>ул. Ниж. Красносельская, д.5, стр.6, офис 39</p>
+          </div>
+          <div class="footer-contacts">
+            <div>
+              <strong>Телефон во Владивостоке:</strong>
+              <a href="tel:+74232495653">+7 (423) 249-56-53</a>
+            </div>
+            <div>
+              <strong>Телефон в Москве:</strong>
+              <a href="tel:+78007075279">8 800 707-52-79</a>
+            </div>
+          </div>
+          <div class="address-block">
+            <strong>Email:</strong>
+            <p><a href="mailto:info1@lodestar.ru">info1@lodestar.ru</a> · офис во Владивостоке<br>
+            <a href="mailto:moscow1@lodestar.ru">moscow1@lodestar.ru</a> · офис в Москве</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Lodestar</span>
+        <div>
+          <a href="#tariffs">Тарифы</a>
+          <a href="#">Наверх ↑</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const form = document.getElementById("port-form");
+    const button = form.querySelector('button[type="submit"]');
+    const originalButtonText = button.textContent;
+
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+
+      button.disabled = true;
+      button.textContent = "Отправка...";
+
+      try {
+        const response = await fetch("/send.php", {
+          method: "POST",
+          body: new FormData(form)
+        });
+
+        if (!response.ok) {
+          alert("Ошибка сервера. Попробуйте позже.");
+          return;
+        }
+
+        const result = await response.text();
+        if (result.trim() === "SEND_OK") {
+          form.reset();
+          window.location.href = "/success.html";
+          return;
+        }
+
+        alert("Не удалось отправить заявку.");
+      } catch (error) {
+        console.error("Ошибка отправки:", error);
+        alert("Не удалось связаться с сервером. Попробуйте позже.");
+      } finally {
+        button.disabled = false;
+        button.textContent = originalButtonText;
+      }
+    });
+  </script>
+
+  <script>
+    const menuButton = document.getElementById('mobileMenuButton');
+    const menu = document.getElementById('mobileMenu');
+    const menuClose = document.getElementById('mobileMenuClose');
+    const overlay = document.getElementById('mobileMenuOverlay');
+
+    function openMenu() {
+      menu.classList.add('is-open');
+      menuButton.setAttribute('aria-expanded', 'true');
+      overlay.classList.add('is-open');
+      document.body.classList.add('menu-open');
+    }
+
+    function closeMenu() {
+      menu.classList.remove('is-open');
+      menuButton.setAttribute('aria-expanded', 'false');
+      overlay.classList.remove('is-open');
+      document.body.classList.remove('menu-open');
+    }
+
+    menuButton.addEventListener('click', openMenu);
+    menuClose.addEventListener('click', closeMenu);
+    overlay.addEventListener('click', closeMenu);
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', closeMenu);
+    });
+
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape') {
+        closeMenu();
+      }
+    });
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      gsap.registerPlugin(ScrollTrigger);
+      const counters = document.querySelectorAll(".counter");
+      counters.forEach(counter => {
+        const target = Number(counter.dataset.target);
+        const value = { number: 0 };
+        gsap.to(value, {
+          number: target,
+          duration: 0.7,
+          ease: "power2.out",
+          scrollTrigger: {
+            trigger: counter,
+            start: "top 85%",
+            toggleActions: "play none none none"
+          },
+          onUpdate: () => {
+            counter.textContent = Math.floor(value.number)
+                    .toLocaleString("ru-RU");
+          }
+        });
+      });
+    });
+  </script>
+
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const cards = document.querySelectorAll("#process .steps article");
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const index = [...cards].indexOf(entry.target);
+
+            setTimeout(() => {
+              entry.target.classList.add("is-visible");
+            }, index * 360);
+
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.15
+      });
+
+      cards.forEach(card => observer.observe(card));
+    });
+  </script>
+
+</body>
+</html>
