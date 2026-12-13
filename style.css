@@ -1876,7 +1876,7 @@ main {
 
     .hero {
         padding: 64px var(--page-gutter) 82px;
-        min-height: 65vh;
+        min-height: 70vh;
     }
 
     .hero h1 {
