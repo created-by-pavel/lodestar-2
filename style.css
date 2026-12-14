@@ -400,7 +400,10 @@ main {
 }
 
 .primary-cta {
-    background: var(--color-black);
+    background: white;
+    font-weight: 900;
+    color: black;
+    font-size: medium;
 }
 
 .market-ribbon {
@@ -692,11 +695,10 @@ main {
 
 .audiences-lead p {
     margin: 0;
-    color: #718093;
+    color: var(--color-muted);
     font-size: 14px;
     line-height: 1.8;
 }
-
 
 /* Editorial grid */
 
@@ -734,7 +736,7 @@ main {
                     rgba(5, 23, 43, .55) 50%,
                     rgba(5, 23, 43, .15) 100%
             ),
-            url("images/shops.webp") center / cover;
+            url("images/hero.png") center / cover;
 
     transition: transform .8s ease;
 }
@@ -814,6 +816,19 @@ main {
     transition: background .3s ease, border-color .3s ease;
 }
 
+/*.img {*/
+/*    position: absolute;*/
+/*    right: 125px;*/
+/*    width: 19%;*/
+/*}*/
+
+/*!* Состояние при появлении в области видимости *!*/
+/*.img.is-visible {*/
+/*    opacity: 1;*/
+/*    transform: translateY(0);*/
+/*    pointer-events: auto;*/
+/*}*/
+
 .audience-editorial-card:hover {
     background: #EDF1F9;
     border-color: #D8E0EC;
@@ -859,7 +874,7 @@ main {
     align-items: center;
     gap: 25px;
     padding: 28px 32px;
-    background: #EEF2FA;
+    background: #F5F7FA;
 }
 
 .audience-wide-number {
@@ -1528,6 +1543,10 @@ main {
         z-index: 101;
     }
 
+    .img {
+        display: none;
+    }
+
     .brand {
         max-width: calc(100% - 58px);
     }
@@ -2034,5 +2053,225 @@ main {
         animation-duration: .01ms !important;
         animation-iteration-count: 1 !important;
         transition-duration: .01ms !important;
+    }
+}
+
+
+/* =========================================
+   LANDING PAGE ADDITIONS
+   Section navigation, audience interaction and final CTA
+========================================= */
+
+/* Compact anchor navigation */
+.section-nav {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    border-top: 1px solid rgba(9, 39, 71, .06);
+    border-bottom: 1px solid rgba(9, 39, 71, .1);
+    background: rgba(242, 242, 242, .94);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+}
+
+.section-nav-inner {
+    display: flex;
+    width: min(100% - 2 * var(--page-gutter), var(--content-width));
+    min-height: 54px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    margin-inline: auto;
+}
+
+.section-nav a {
+    flex: 0 0 auto;
+    color: #526b7c;
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color .2s ease;
+}
+
+.section-nav a:hover {
+    color: var(--color-primary);
+}
+
+.section-nav .section-nav-cta {
+    display: inline-flex;
+    min-height: 34px;
+    align-items: center;
+    gap: 9px;
+    padding: 7px 13px;
+    border-radius: 5px;
+    background: var(--color-primary);
+    color: #fff;
+}
+
+.section-nav .section-nav-cta:hover {
+    background: var(--color-primary-dark);
+    color: #fff;
+}
+
+.section-nav-cta span {
+    font-size: 15px;
+}
+
+/* Audience cards: secondary categories become active on hover */
+.audience-editorial-card,
+.audience-editorial-wide {
+    transition:
+            background .3s ease,
+            border-color .3s ease,
+            color .3s ease;
+}
+
+.audience-editorial-card:hover {
+    border-color: transparent;
+    background: linear-gradient(115deg, #005bff 0%, #3946df 48%, #a91abc 100%);
+}
+
+.audience-editorial-card:hover h3,
+.audience-editorial-card:hover > div > p:last-child,
+.audience-editorial-card:hover .audience-editorial-number,
+.audience-editorial-card:hover .audience-editorial-label,
+.audience-editorial-card:hover .audience-editorial-arrow {
+    color: #fff;
+}
+
+.audience-editorial-card:hover > div > p:last-child {
+    color: rgba(255, 255, 255, .86);
+}
+
+.audience-editorial-wide:hover {
+    background: linear-gradient(115deg, #005bff 0%, #3946df 48%, #a91abc 100%);
+}
+
+.audience-editorial-wide:hover .audience-wide-number,
+.audience-editorial-wide:hover .audience-editorial-label,
+.audience-editorial-wide:hover h3,
+.audience-editorial-wide:hover .audience-wide-content > p:last-child {
+    color: #fff;
+}
+
+.audience-editorial-wide:hover .audience-wide-mark {
+    border-color: rgba(255, 255, 255, .55);
+    color: #fff;
+}
+
+/* Final consultation callout */
+.consultation-cta {
+    display: flex;
+    width: min(100% - 2 * var(--page-gutter), var(--content-width));
+    align-items: center;
+    justify-content: space-between;
+    gap: 36px;
+    margin: var(--section-space) auto 0;
+    padding: clamp(30px, 4.5vw, 58px);
+    border-radius: 12px;
+    background:
+            linear-gradient(115deg, rgba(5, 28, 62, .97), rgba(31, 75, 170, .94) 58%, rgba(74, 45, 154, .94));
+    box-shadow: 0 18px 48px rgba(9, 39, 71, .16);
+    color: #fff;
+}
+
+.consultation-cta-copy {
+    max-width: 700px;
+}
+
+.consultation-cta .eyebrow {
+    margin-bottom: 14px;
+    color: #b9c8ff;
+}
+
+.consultation-cta h2 {
+    margin: 0 0 14px;
+    color: #fff;
+    font-size: clamp(27px, 3.4vw, 42px);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -.045em;
+}
+
+.consultation-cta-copy > p:last-child {
+    max-width: 650px;
+    margin: 0;
+    color: rgba(255, 255, 255, .82);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.consultation-cta-button {
+    display: inline-flex;
+    min-width: 225px;
+    min-height: 54px;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    padding: 14px 20px;
+    border: 1px solid rgba(255, 255, 255, .25);
+    border-radius: 6px;
+    background: #fff;
+    color: #092747;
+    font-size: 14px;
+    font-weight: 800;
+    text-decoration: none;
+    transition: transform .2s ease, background .2s ease;
+}
+
+.consultation-cta-button:hover {
+    transform: translateY(-2px);
+    background: #eaf0ff;
+}
+
+.consultation-cta-button span {
+    font-size: 18px;
+}
+
+@media (max-width: 1000px) {
+    .section-nav-inner {
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    .section-nav-inner::-webkit-scrollbar {
+        display: none;
+    }
+
+    .consultation-cta {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 24px;
+    }
+}
+
+@media (max-width: 800px) {
+    .section-nav {
+        display: none;
+    }
+
+    .consultation-cta {
+        width: calc(100% - 2 * var(--page-gutter));
+        margin-top: var(--section-space);
+        padding: 28px 22px;
+    }
+
+    .consultation-cta-copy > p:last-child {
+        font-size: 14px;
+    }
+
+    .consultation-cta-button {
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .section-nav a,
+    .audience-editorial-card,
+    .audience-editorial-wide,
+    .consultation-cta-button {
+        transition: none;
     }
 }
